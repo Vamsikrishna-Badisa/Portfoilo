@@ -23,7 +23,7 @@ const Footer = () => {
       <div className="footer-content">
         <div className="footer-section">
           <h3>Vamsi Krishna Badisa</h3>
-          <p>Frontend Developer & CS Engineering Student</p>
+          <p>Frontend Developer & CSE Engineering Student</p>
         </div>
 
         <div className="footer-section">
